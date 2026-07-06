@@ -1,8 +1,8 @@
-name: Telegram Quiz Bot
+name: Advanced Grammar Auto Poster
 on:
   schedule:
-    - cron: '0 14 * * *' # প্রতিদিন বাংলাদেশ সময় রাত ৮টায় (UTC দুপুর ২টা)
-  workflow_dispatch: # হাত দিয়ে টেস্ট রান করার বোতাম
+    - cron: '0 14 * * *' # বাংলাদেশ সময় রাত ৮টা
+  workflow_dispatch:
 
 jobs:
   run-bot:
